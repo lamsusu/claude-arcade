@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>붉은 양털 찾기</title>
+<meta name="claude:search" content="2027년 붉은 양의 해를 맞아 만든 숨은 물건 찾기 게임. 수북한 양털 더미를 손가락이나 마우스로 헤쳐 숨어 있는 붉은 양털을 찾고, 모은 털로 붉은 양을 완성한다. 7단계, 시간제한, 최고 기록. 진홍색 바탕에 포근한 양털 그림. Hidden object game, find the red wool, Year of the Red Sheep.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+
+    <main id="app">
+        <header>
+            <div>
+                <h1>붉은 양털 찾기</h1>
+                <p id="stat" aria-live="polite">2027 정미년, 붉은 양의 해</p>
+            </div>
+            <div id="mini">
+            </div>
+        </header>
+        <div class="hud">
+            <div class="bar">
+                <div id="fill">                   
+                </div>
+            </div>
+            <span id="sec">40초</span>
+            <button id="hint">힌트 3</button>
+            <button id="snd" aria-pressed="true">소리 켬</button>
+        </div>
+        <section id="board">
+            <canvas id="cv" tabindex="0" role="application" aria-label="양털 더미. 방향키로 헤치고 엔터로 집습니다."></canvas>
+            <div id="toast" role="status"></div>
+            <div id="card"><div>
+                <div id="pic"></div>
+                <h2 id="ttl">붉은 양이 털을 잃어버렸어요</h2>
+                <p id="txt">양털 더미를 문질러서 헤치고, 숨어 있는 붉은 털을 콕 눌러 주세요.붉은 양의 털에는 금빛 곱슬결이 있어요.</p>
+                <button id="go">찾으러 가기</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script src="game.js"></script></body></html>
